@@ -1,0 +1,25 @@
+{
+  "name": "week1-website",
+  "version": "1.0.0",
+  "description": "Thailand Travel Website",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "live-server"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Unox1st/week1-website.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/Unox1st/week1-website/issues"
+  },
+  "homepage": "https://github.com/Unox1st/week1-website#readme",
+  "devDependencies": {
+    "live-server": "^1.2.2"
+  }
+}
